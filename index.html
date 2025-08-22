@@ -1,0 +1,78 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>New Java Project</title>
+
+    <style>
+       body ,  
+    html {
+      font-family: Arial, sans-serif;
+      padding: 20px;
+      align-items: center;
+      justify-content: center;
+    }
+    h2 {
+      color: green;
+    }
+    ul {
+      margin-top: 15px;
+      padding: 0;
+      list-style: none;
+    }
+    ul li {
+      background: #f2f2f2;
+      margin: 5px 0;
+      padding: 8px;
+      border-radius: 5px;
+    }
+    input {
+      padding: 8px;
+      border: 1px solid #ccc;
+      border-radius: 5px;
+    }
+    button {
+      padding: 9px 15px;
+      background: green;
+      color: white;
+      border: none;
+      border-radius: 5px;
+      cursor: pointer;
+      margin-left: 5px;
+    }
+    button:hover {
+      background: darkgreen;
+    }
+        .removeBtn {
+      background: red;
+      font-size: 12px;
+      padding: 5px 10px;
+    }
+    .removeBtn:hover {
+      background: darkred;
+    }
+        .clearBtn {
+      background: orange;
+    }
+    .clearBtn:hover {
+      background: darkorange;
+    }
+
+    </style>
+</head>
+<body> 
+    
+    <center>
+        <h2>Fruits List</h2>
+        
+        <input type="text" id="fruitInput" placeholder="Enter fruit name">
+        <button onclick="addFruit()">Add Fruit</button>
+          <button class="clearBtn" onclick="clearAll()">Clear All</button>
+
+
+        <ul id="Fruits"></ul>
+    </center>
+  <script src="app.js"></script>
+</body>
+</html>
